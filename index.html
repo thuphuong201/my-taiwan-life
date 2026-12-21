@@ -1,1 +1,142 @@
 
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Taiwan Life | 我的台灣生活</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">🌸 My Taiwan Life</div>
+    <p class="side-caption">MY LITTLE WORLD</p>
+
+    <nav>
+      <a href="#home" class="nav-link active">🏠 首頁 <span>Home</span></a>
+      <a href="#study" class="nav-link">📚 中文學習 <span>Study</span></a>
+      <a href="#finance" class="nav-link">💰 記帳管理 <span>Finance</span></a>
+      <a href="#tasks" class="nav-link">📝 每日計畫 <span>Tasks</span></a>
+    </nav>
+
+    <div class="sidebar-note">
+      <div>🌷</div>
+      <strong>Small steps every day!</strong>
+      <p>每天進步一點點 ♡</p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">MY PERSONAL SPACE ♡</p>
+        <h1>Welcome to My Taiwan Life!</h1>
+        <p class="subtitle">一起把每一天過得更美好。🌸</p>
+      </div>
+      <div class="avatar">🌷</div>
+    </header>
+
+    <section class="hero" id="home">
+      <div>
+        <span class="hero-tag">A LITTLE JOURNEY IN TAIWAN</span>
+        <h2>Make today<br>something beautiful.</h2>
+        <p>學習、生活、成長，記錄每一個小小的幸福。</p>
+        <a href="#tasks" class="hero-button">Start my day ♡</a>
+      </div>
+      <div class="hero-flower">🌸</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>📚</span>
+        <p>Chinese Words</p>
+        <strong id="wordCount">0</strong>
+        <small>個單字</small>
+      </div>
+      <div class="stat-card">
+        <span>💰</span>
+        <p>Today's Expenses</p>
+        <strong id="expenseTotal">NT$ 0</strong>
+        <small>今日花費</small>
+      </div>
+      <div class="stat-card">
+        <span>📝</span>
+        <p>Completed Tasks</p>
+        <strong id="taskCount">0</strong>
+        <small>已完成任務</small>
+      </div>
+    </section>
+
+    <section class="content-grid">
+
+      <div class="panel" id="study">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LEARN SOMETHING NEW</p>
+            <h2>📚 中文學習</h2>
+          </div>
+          <span class="pill">Study</span>
+        </div>
+
+        <form id="wordForm" class="input-form">
+          <input id="wordInput" placeholder="輸入中文單字..." required>
+          <input id="pinyinInput" placeholder="Pinyin..." required>
+          <input id="meaningInput" placeholder="Nghĩa tiếng Việt..." required>
+          <button type="submit">＋ 新增</button>
+        </form>
+
+        <div id="wordList" class="item-list"></div>
+      </div>
+
+      <div class="panel" id="finance">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TAKE CARE OF YOUR MONEY</p>
+            <h2>💰 記帳管理</h2>
+          </div>
+          <span class="pill">Finance</span>
+        </div>
+
+        <form id="expenseForm" class="input-form">
+          <input id="expenseName" placeholder="Tên khoản chi..." required>
+          <input id="expenseAmount" type="number" min="1" placeholder="金額 NT$" required>
+          <button type="submit">＋ 新增</button>
+        </form>
+
+        <div id="expenseList" class="item-list"></div>
+      </div>
+
+    </section>
+
+    <section class="panel tasks-panel" id="tasks">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PLAN YOUR HAPPY DAY</p>
+          <h2>📝 每日計畫</h2>
+        </div>
+        <span class="pill">To-do List</span>
+      </div>
+
+      <form id="taskForm" class="input-form task-form">
+        <input id="taskInput" placeholder="今天想完成什麼呢？" required>
+        <button type="submit">＋ 新增任務</button>
+      </form>
+
+      <div id="taskList" class="item-list"></div>
+    </section>
+
+    <footer>
+      Made with ♡ by My Taiwan Life Team
+      <p>我的台灣生活 · Every day is a new beginning 🌷</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
